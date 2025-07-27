@@ -1,0 +1,17 @@
+# This is a config for E2B sandbox template.
+# You can use template ID (uv97pjyhe4syx0bwp1lu) or template name (larimar-tech-nextjs-test-01) to create a sandbox:
+
+# Python SDK
+# from e2b import Sandbox, AsyncSandbox
+# sandbox = Sandbox("larimar-tech-nextjs-test-01") # Sync sandbox
+# sandbox = await AsyncSandbox.create("larimar-tech-nextjs-test-01") # Async sandbox
+
+# JS SDK
+# import { Sandbox } from 'e2b'
+# const sandbox = await Sandbox.create('larimar-tech-nextjs-test-01')
+
+team_id = "4819883b-1af3-4533-9045-e68ac173e1b4"
+start_cmd = "/compile_page.sh"
+dockerfile = "e2b.Dockerfile"
+template_name = "larimar-tech-nextjs-test-01"
+template_id = "uv97pjyhe4syx0bwp1lu"
