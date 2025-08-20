@@ -1,8 +1,10 @@
 import { messagesRouter } from "@/modules/messages/server/prodesures";
 import { createTRPCRouter } from "../init";
 import { projectsRouter } from "@/modules/projects/server/prodesures";
+import { usageRouter } from "@/modules/usage/server/procedure";
 
 export const appRouter = createTRPCRouter({
+  usage: usageRouter,
   messages: messagesRouter,
   projects: projectsRouter,
 });
