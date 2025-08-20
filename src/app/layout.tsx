@@ -27,7 +27,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <ClerkProvider>
+    <ClerkProvider appearance={{ variables: { colorPrimary: "#00a2ff" } }}>
       <TRPCReactProvider>
         <html lang="en" suppressHydrationWarning>
           <body
