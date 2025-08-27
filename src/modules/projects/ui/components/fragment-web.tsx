@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ExternalLinkIcon, RefreshCcwIcon } from "lucide-react";
-import { Fragment } from "@/generated/prisma";
+// import { Fragment } from "@/generated/prisma";
+import { Fragment } from "@prisma/client";
 import { Button } from "@/components/ui/button";
 import { Hint } from "@/components/hint";
 

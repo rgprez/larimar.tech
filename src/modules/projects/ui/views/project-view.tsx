@@ -12,7 +12,8 @@ import {
   ResizablePanelGroup,
 } from "@/components/ui/resizable";
 import { MessagesContainer } from "../components/messages-container";
-import { Fragment } from "@/generated/prisma";
+// import { Fragment } from "@/generated/prisma";
+import { Fragment } from "@prisma/client";
 import { ProjectHeader } from "../components/project-header";
 import { CodeIcon, CrownIcon, EyeIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
