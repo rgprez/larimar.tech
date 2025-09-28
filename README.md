@@ -1,36 +1,109 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Larimar.tech — AI-Powered Code Generation Platform
 
-## Getting Started
+**Live App:** [larimar-tech.vercel.app](https://larimar-tech.vercel.app/)  
+**Author:** [Ramon G. Perez](https://www.linkedin.com/in/ramongperez/)
 
-First, run the development server:
+---
+
+## 🌟 Overview
+
+Larimar.tech is a **full-stack AI-powered code generation platform** that demonstrates how artificial intelligence can accelerate software development.
+
+With Larimar, users describe the application they want to build, and the platform generates production-ready code — complete with **real-time previews, project management tools, and a credit-based usage system**.
+
+👉 This project showcases my ability to:
+
+- Design and ship **scalable, full-stack applications**
+- Integrate **AI workflows** into real-world products
+- Balance **developer experience, performance, and security**
+- Build polished, responsive UIs with modern frameworks
+
+---
+
+## ✨ Key Features
+
+- 🤖 **AI-Powered Code Generation** — Generates functional code snippets & app structures from natural language prompts
+- 🖥 **Live Preview Sandbox** — Test and iterate instantly in-browser
+- 📂 **Project Management Tools** — Organize and track multiple AI-generated projects
+- 💳 **Credit-Based Usage System** — Resource management with transparent usage tracking
+- 🔑 **Secure Auth** — Authentication & authorization powered by Clerk
+- 📱 **Responsive UI** — Tailwind + Shadcn for a modern developer-friendly interface
+- ⚡ **Scalable, Event-Driven Architecture** — Serverless functions + Inngest for background AI tasks
+
+---
+
+## 🛠 Technology Stack
+
+### Frontend
+
+- **Next.js 15.4.4** (React 19, SSR/SSG)
+- **Tailwind CSS** + **Shadcn UI**
+- **React Query**, **React Hook Form**, **Zod**
+
+### Backend & API
+
+- **tRPC** (end-to-end type safety)
+- **Prisma** + **PostgreSQL**
+- **Inngest** (event-driven AI workflows)
+- **Clerk** (authentication & user management)
+
+### AI & Developer Tools
+
+- **@e2b/code-interpreter** (sandboxed code execution)
+- **TypeScript** (full-stack type safety)
+- **ESLint** (code quality & consistency)
+
+---
+
+## 🧩 Architecture Highlights
+
+- **Monorepo structure** → modular separation of concerns
+- **tRPC API layer** → type-safe, no REST/GraphQL boilerplate
+- **Event-driven AI workflows** → async background jobs with Inngest
+- **Scalable serverless deployment** → optimized for Vercel
+
+---
+
+## 🚀 Getting Started
+
+Clone the repo and run locally:
 
 ```bash
+git clone https://github.com/rgprez/larimar.tech.git
+cd larimar.tech
+npm install
+cp .env.example .env   # Add your keys
+npx prisma migrate dev
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit [http://localhost:3000](http://localhost:3000) to see it running.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📸 Screenshots & Demo
 
-## Learn More
+> _Coming soon: GIF demo & video walkthrough with AI voiceover_
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📚 Learn More
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- [Next.js Docs](https://nextjs.org/docs)
+- [tRPC Docs](https://trpc.io/)
+- [Prisma Docs](https://www.prisma.io/docs/)
+- [Inngest Docs](https://www.inngest.com/docs)
+- [Clerk Docs](https://clerk.com/docs)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 👨‍💻 About the Author
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+I’m **Ramon G. Perez**, a **Full-Stack Engineer specializing in AI-powered applications**.  
+Larimar.tech is a showcase of my ability to:
+
+- Build **scalable, full-stack applications** with modern frameworks
+- Integrate **AI workflows** into production-ready software
+- Deliver polished, user-centric developer tools
+
+👉 Let’s connect on [LinkedIn](https://www.linkedin.com/in/ramongperez/) or explore more of my work on [GitHub](https://github.com/rgprez).
